@@ -2,7 +2,6 @@
 
 **Developer:** Ronald Hester Jr.
 **Course:** CSC 372 - Web Development
-**University:** University of North Carolina at Greensboro
 
 ## Project Overview
 
